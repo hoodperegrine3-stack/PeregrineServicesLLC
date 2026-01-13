@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Peregrine Services LLC</title>
+    <meta name="description" content="Privacy Policy for Peregrine Services LLC - Protecting your personal information">
+    <meta name="author" content="Peregrine Services LLC">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦅</text></svg>">
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-dark: #0a3a66;
+            --secondary: #3b8bb6;
+            --accent: #f39c12;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --text: #334155;
+            --gray: #64748b;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 1.8rem;
+        }
+        
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+        
+        /* Main Content */
+        .privacy-container {
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin: 40px auto;
+            max-width: 1000px;
+        }
+        
+        .privacy-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border);
+        }
+        
+        .page-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+        
+        .effective-date {
+            color: var(--gray);
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary);
+            margin: 40px 0 20px 0;
+            font-size: 1.5rem;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark);
+            margin: 25px 0 10px 0;
+            font-size: 1.2rem;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .highlight-box {
+            background-color: var(--light);
+            padding: 20px;
+            border-left: 4px solid var(--primary);
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .contact-section {
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border: 1px solid var(--border);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            position: relative;
+            padding-bottom: 10px;
+            color: white;
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background-color: var(--accent);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links a i {
+            margin-right: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .back-link i {
+            margin-right: 8px;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: var(--shadow);
+                padding: 1rem;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav li {
+                margin: 0 0 1rem 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .privacy-container {
+                padding: 30px 20px;
+                margin: 20px auto;
+            }
+            
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .privacy-container {
+                padding: 20px 15px;
+            }
+            
+            .page-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-falcon"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Peregrine Services LLC</h1>
+                        <p>Professional Business Solutions</p>
+                    </div>
+                </div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="privacy-policy.html" class="active">Privacy Policy</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Privacy Policy Content -->
+    <div class="container">
+        <div class="privacy-container">
+            <div class="privacy-header">
+                <h1 class="page-title">Privacy Policy</h1>
+                <p class="effective-date"><strong>Effective Date:</strong> January 1, 2026 | <strong>Last Updated:</strong> January 1, 2026</p>
+            </div>
+
+            <div class="content">
+                <div class="highlight-box">
+                    <p><strong>Notice:</strong> This Privacy Policy describes how Peregrine Services LLC ("we", "us", or "our") collects, uses, and protects your personal information. By using our website and services, you agree to the terms outlined in this policy.</p>
+                </div>
+                
+                <h2>1. Information We Collect</h2>
+                <h3>1.1 Personal Information You Provide</h3>
+                <p>When you interact with our website or services, you may provide us with:</p>
+                <ul>
+                    <li><strong>Contact Information:</strong> Name, email address, phone number, company name, and business address</li>
+                    <li><strong>Business Information:</strong> Job title, industry, company size, and other business-related details</li>
+                    <li><strong>Communication Data:</strong> Messages, inquiries, and other communications you send to us</li>
+                    <li><strong>Service Information:</strong> Details about the services you are interested in or have engaged us to provide</li>
+                </ul>
+                
+                <h3>1.2 Information Collected Automatically</h3>
+                <p>When you visit our website, we may automatically collect:</p>
+                <ul>
+                    <li><strong>Technical Data:</strong> IP address, browser type and version, time zone, browser plug-in types, operating system</li>
+                    <li><strong>Usage Data:</strong> Pages visited, time spent on pages, navigation paths, clickstream data</li>
+                    <li><strong>Device Information:</strong> Device type, device identifiers, mobile network information</li>
+                    <li><strong>Cookies and Similar Technologies:</strong> We use cookies to enhance user experience and analyze website traffic</li>
+                </ul>
+                
+                <h2>2. How We Use Your Information</h2>
+                <p>We use the information we collect for the following purposes:</p>
+                <ul>
+                    <li>To provide, operate, and maintain our business services</li>
+                    <li>To respond to your inquiries and provide customer support</li>
+                    <li>To communicate with you about our services, updates, and offers</li>
+                    <li>To improve our website and services based on user feedback and analytics</li>
+                    <li>To process transactions and send related information</li>
+                    <li>To prevent fraud and enhance security</li>
+                    <li>To comply with legal obligations and protect our legal rights</li>
+                    <li>For internal business purposes such as data analysis and research</li>
+                </ul>
+                
+                <h2>3. Legal Basis for Processing (GDPR Compliance)</h2>
+                <p>If you are located in the European Economic Area (EEA), our legal basis for collecting and using your personal information depends on the context in which we collect it:</p>
+                <ul>
+                    <li><strong>Contractual Necessity:</strong> When we need to perform a contract with you</li>
+                    <li><strong>Legitimate Interests:</strong> When processing is in our legitimate business interests</li>
+                    <li><strong>Legal Compliance:</strong> When we need to comply with legal obligations</li>
+                    <li><strong>Consent:</strong> When you have given us explicit permission</li>
+                </ul>
+                
+                <h2>4. How We Share Your Information</h2>
+                <p>We do not sell your personal information. We may share your information in the following limited circumstances:</p>
+                
+                <h3>4.1 With Service Providers</h3>
+                <p>We may share your information with third-party vendors who provide services on our behalf, such as:</p>
+                <ul>
+                    <li>Website hosting and maintenance</li>
+                    <li>Data analysis and analytics services</li>
+                    <li>Customer relationship management (CRM) software</li>
+                    <li>Email marketing services</li>
+                    <li>Payment processing services</li>
+                </ul>
+                <p>These service providers are contractually obligated to protect your information and use it only for the purposes we specify.</p>
+                
+                <h3>4.2 For Legal Reasons</h3>
+                <p>We may disclose your information if required to do so by law or in response to:</p>
+                <ul>
+                    <li>Valid legal requests (subpoenas, court orders, etc.)</li>
+                    <li>Government investigations</li>
+                    <li>To protect our rights, property, or safety, or that of others</li>
+                    <li>To prevent fraud or other illegal activities</li>
+                </ul>
+                
+                <h3>4.3 Business Transfers</h3>
+                <p>In the event of a merger, acquisition, or sale of all or a portion of our assets, your information may be transferred as part of that transaction. We will notify you via email and/or a prominent notice on our website of any change in ownership or uses of your personal information.</p>
+                
+                <h2>5. Data Security</h2>
+                <p>We implement appropriate technical and organizational security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. These measures include:</p>
+                <ul>
+                    <li>Secure socket layer (SSL) technology to encrypt data transmissions</li>
+                    <li>Regular security assessments and vulnerability testing</li>
+                    <li>Access controls and authentication procedures</li>
+                    <li>Employee training on data protection</li>
+                    <li>Regular backup of data</li>
+                </ul>
+                <div class="warning-box">
+                    <p><strong>Security Notice:</strong> While we implement reasonable security measures, no method of transmission over the Internet or electronic storage is 100% secure. We cannot guarantee absolute security of your information.</p>
+                </div>
+                
+                <h2>6. Data Retention</h2>
+                <p>We retain your personal information only for as long as necessary to fulfill the purposes for which it was collected, including for the purposes of satisfying any legal, accounting, or reporting requirements.</p>
+                <p>To determine the appropriate retention period, we consider:</p>
+                <ul>
+                    <li>The amount, nature, and sensitivity of the personal data</li>
+                    <li>The potential risk of harm from unauthorized use or disclosure</li>
+                    <li>The purposes for which we process the data</li>
+                    <li>Applicable legal requirements</li>
+                </ul>
+                
+                <h2>7. Your Rights and Choices</h2>
+                <p>Depending on your location, you may have certain rights regarding your personal information:</p>
+                
+                <h3>7.1 Access and Correction</h3>
+                <p>You have the right to access the personal information we hold about you and to request correction of inaccurate or incomplete information.</p>
+                
+                <h3>7.2 Deletion</h3>
+                <p>You may request deletion of your personal information, subject to certain legal exceptions where we are required to retain the information.</p>
+                
+                <h3>7.3 Restriction and Objection</h3>
+                <p>You may request restriction of processing or object to certain types of processing of your personal information.</p>
+                
+                <h3>7.4 Data Portability</h3>
+                <p>You may request a copy of your personal information in a structured, commonly used, and machine-readable format.</p>
+                
+                <h3>7.5 Opt-Out of Marketing</h3>
+                <p>You may opt out of receiving marketing communications from us at any time by using the unsubscribe link in our emails or contacting us directly.</p>
+                
+                <h3>7.6 Do Not Track Signals</h3>
+                <p>Our website does not currently respond to "Do Not Track" signals from web browsers.</p>
+                
+                <h2>8. Cookies and Tracking Technologies</h2>
+                <p>We use cookies and similar tracking technologies to enhance your experience on our website. Cookies are small data files placed on your device when you visit our site.</p>
+                
+                <h3>8.1 Types of Cookies We Use</h3>
+                <ul>
+                    <li><strong>Essential Cookies:</strong> Required for the website to function properly</li>
+                    <li><strong>Analytics Cookies:</strong> Help us understand how visitors interact with our website</li>
+                    <li><strong>Preference Cookies:</strong> Remember your settings and preferences</li>
+                    <li><strong>Marketing Cookies:</strong> Track your browsing habits to display relevant advertising</li>
+                </ul>
+                
+                <h3>8.2 Managing Cookies</h3>
+                <p>You can control cookies through your browser settings. Most browsers allow you to:</p>
+                <ul>
+                    <li>See what cookies are stored on your device</li>
+                    <li>Delete cookies individually or all at once</li>
+                    <li>Block cookies from specific sites or all sites</li>
+                    <li>Set preferences for certain types of cookies</li>
+                </ul>
+                <p>Note that disabling cookies may affect your experience on our website and some features may not function properly.</p>
+                
+                <h2>9. Third-Party Links</h2>
+                <p>Our website may contain links to third-party websites. This Privacy Policy does not apply to those websites. We encourage you to review the privacy policies of any third-party sites you visit.</p>
+                
+                <h2>10. Children's Privacy</h2>
+                <p>Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately.</p>
+                
+                <h2>11. International Data Transfers</h2>
+                <p>We are based in the United States, and your information may be processed and stored in the United States or other countries. By using our services, you consent to the transfer of your information to countries outside your country of residence, which may have different data protection rules.</p>
+                <p>For transfers from the EEA to countries not considered adequate by the European Commission, we have implemented appropriate safeguards, such as standard contractual clauses, to protect your personal information.</p>
+                
+                <h2>12. California Privacy Rights</h2>
+                <p>If you are a California resident, you have the following rights under the California Consumer Privacy Act (CCPA):</p>
+                <ul>
+                    <li>The right to know what personal information is collected, used, shared, or sold</li>
+                    <li>The right to delete personal information collected from you</li>
+                    <li>The right to opt-out of the sale of your personal information</li>
+                    <li>The right to non-discrimination for exercising your CCPA rights</li>
+                </ul>
+                <p>To exercise your California privacy rights, please contact us using the information below.</p>
+                
+                <h2>13. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date. We may also notify you via email or a prominent notice on our website for material changes.</p>
+                <p>We encourage you to review this Privacy Policy periodically for any changes. Your continued use of our services after any modification indicates your acceptance of the updated Privacy Policy.</p>
+                
+                <h2>14. Contact Us</h2>
+                <div class="contact-section">
+                    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+                    
+                    <p><strong>Peregrine Services LLC</strong><br>
+                    Attn: Privacy Officer<br>
+                    118 Cypress Bay Dr.<br>
+                    Ponte Vedra, FL 32081<br>
+                    United States</p>
+                    
+                    <p>Email: <strong>privacy@peregrineservicesllc.com</strong><br>
+                    Phone: <strong>(904) 555-0123</strong></p>
+                    
+                    <p>We will respond to your inquiry within 30 days of receipt.</p>
+                </div>
+                
+                <p>This Privacy Policy complies with applicable US privacy laws and regulations, including but not limited to state-specific requirements and international data protection standards where applicable.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Peregrine Services LLC</h3>
+                    <p>Premium professional business solutions in Ponte Vedra, Florida. Strategic services for business growth and optimization since 2024.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <p><i class="fas fa-map-marker-alt"></i> 118 Cypress Bay Dr.<br>Ponte Vedra, FL 32081<br>United States</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="index.html#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal & Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="privacy-policy.html" class="active"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="terms-of-use.html"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+                        <li><a href="service-agreement.html"><i class="fas fa-chevron-right"></i> Service Agreement</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024-2026 Peregrine Services LLC. All rights reserved. | 118 Cypress Bay Dr., Ponte Vedra, FL 32081, United States</p>
+                <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Main Website</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#main-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('main-nav').classList.remove('active');
+            });
+        });
+        
+        // Set current year in footer
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElements = document.querySelectorAll('#currentYear');
+            yearElements.forEach(el => {
+                el.textContent = '2026';
+            });
+        });
+    </script>
+</body>
+</html>

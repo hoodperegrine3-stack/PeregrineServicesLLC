@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Peregrine Services LLC</title>
+    <meta name="description" content="Terms of Service for Peregrine Services LLC - Governing your use of our website and services">
+    <meta name="author" content="Peregrine Services LLC">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦅</text></svg>">
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-dark: #0a3a66;
+            --secondary: #3b8bb6;
+            --accent: #f39c12;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --text: #334155;
+            --gray: #64748b;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 1.8rem;
+        }
+        
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+        
+        /* Main Content */
+        .terms-container {
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin: 40px auto;
+            max-width: 1000px;
+        }
+        
+        .terms-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border);
+        }
+        
+        .page-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+        
+        .effective-date {
+            color: var(--gray);
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary);
+            margin: 40px 0 20px 0;
+            font-size: 1.5rem;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark);
+            margin: 25px 0 10px 0;
+            font-size: 1.2rem;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .highlight-box {
+            background-color: var(--light);
+            padding: 20px;
+            border-left: 4px solid var(--primary);
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .legal-notice {
+            background-color: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .contact-section {
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border: 1px solid var(--border);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            position: relative;
+            padding-bottom: 10px;
+            color: white;
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background-color: var(--accent);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links a i {
+            margin-right: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .back-link i {
+            margin-right: 8px;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: var(--shadow);
+                padding: 1rem;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav li {
+                margin: 0 0 1rem 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .terms-container {
+                padding: 30px 20px;
+                margin: 20px auto;
+            }
+            
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .terms-container {
+                padding: 20px 15px;
+            }
+            
+            .page-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-falcon"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Peregrine Services LLC</h1>
+                        <p>Professional Business Solutions</p>
+                    </div>
+                </div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="terms-of-use.html" class="active">Terms of Service</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Terms of Service Content -->
+    <div class="container">
+        <div class="terms-container">
+            <div class="terms-header">
+                <h1 class="page-title">Terms of Service</h1>
+                <p class="effective-date"><strong>Effective Date:</strong> January 1, 2026 | <strong>Last Updated:</strong> January 1, 2026</p>
+            </div>
+
+            <div class="content">
+                <div class="warning-box">
+                    <p><strong>IMPORTANT NOTICE:</strong> THESE TERMS OF SERVICE GOVERN YOUR USE OF OUR WEBSITE AND SERVICES. BY ACCESSING OR USING OUR WEBSITE, YOU AGREE TO BE BOUND BY THESE TERMS. IF YOU DO NOT AGREE TO THESE TERMS, PLEASE DO NOT USE OUR WEBSITE OR SERVICES.</p>
+                </div>
+                
+                <h2>1. Agreement to Terms</h2>
+                <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "you", or "your") and Peregrine Services LLC ("Company", "we", "us", or "our") regarding your access to and use of our website (peregrineservicesllc.com) and any related services (collectively, the "Services").</p>
+                <p>By accessing or using our Services, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you are using our Services on behalf of a company or other legal entity, you represent that you have the authority to bind such entity to these Terms.</p>
+                
+                <h2>2. Changes to Terms</h2>
+                <p>We reserve the right to modify or replace these Terms at any time at our sole discretion. If we make material changes to these Terms, we will provide notice through our Services or by other means to give you the opportunity to review the changes before they become effective.</p>
+                <p>Your continued use of our Services after any such changes constitutes your acceptance of the new Terms. If you do not agree to any of these Terms or any future Terms, do not use or access our Services.</p>
+                
+                <h2>3. Eligibility</h2>
+                <p>You must be at least 18 years of age to use our Services. By using our Services, you represent and warrant that:</p>
+                <ul>
+                    <li>You are at least 18 years old</li>
+                    <li>You have the right, authority, and capacity to enter into these Terms</li>
+                    <li>You will comply with these Terms</li>
+                    <li>You have not been previously suspended or removed from our Services</li>
+                </ul>
+                
+                <h2>4. Account Registration</h2>
+                <p>Certain features of our Services may require you to register for an account. When you register for an account, you agree to:</p>
+                <ul>
+                    <li>Provide accurate, current, and complete information</li>
+                    <li>Maintain and promptly update your account information</li>
+                    <li>Maintain the security of your password and accept all risks of unauthorized access to your account</li>
+                    <li>Notify us immediately if you discover or suspect any security breaches related to our Services</li>
+                    <li>Take responsibility for all activities that occur under your account</li>
+                </ul>
+                <p>We reserve the right to disable any user account at any time in our sole discretion, including if you have failed to comply with any provision of these Terms.</p>
+                
+                <h2>5. Services Description</h2>
+                <p>Peregrine Services LLC provides professional business consulting, operational optimization, and project management services to businesses in various industries. The specific services we provide will be detailed in a separate service agreement ("Service Agreement") between you and Peregrine Services LLC.</p>
+                <p>These Terms govern your use of our website and preliminary interactions with us. Any formal engagement for professional services will be governed by a separate Service Agreement that will supersede these Terms with respect to the specific services provided.</p>
+                
+                <h2>6. Intellectual Property Rights</h2>
+                <h3>6.1 Our Content</h3>
+                <p>All content on our website, including but not limited to text, graphics, logos, images, audio clips, digital downloads, data compilations, and software, is the property of Peregrine Services LLC or its content suppliers and is protected by United States and international copyright, trademark, and other intellectual property laws.</p>
+                
+                <h3>6.2 Limited License</h3>
+                <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, non-sublicensable license to access and use our Services for your legitimate business purposes. This license does not include any right to:</p>
+                <ul>
+                    <li>Resell or commercially use our Services or content</li>
+                    <li>Collect and use any product listings, descriptions, or prices</li>
+                    <li>Download or copy account information for the benefit of another business</li>
+                    <li>Use data mining, robots, or similar data gathering and extraction tools</li>
+                    <li>Make derivative uses of our Services or content</li>
+                    <li>Use any meta tags or other "hidden text" utilizing our name or trademarks</li>
+                </ul>
+                
+                <h3>6.3 Trademarks</h3>
+                <p>"Peregrine Services LLC", our logo, and all related names, logos, product and service names, designs, and slogans are trademarks of Peregrine Services LLC or its affiliates or licensors. You must not use such marks without our prior written permission.</p>
+                
+                <h3>6.4 User Content</h3>
+                <p>If you submit, post, or transmit any content through our Services ("User Content"), you grant us a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, sublicensable license to use, reproduce, modify, adapt, publish, translate, distribute, and display such User Content in connection with our Services.</p>
+                <p>You represent and warrant that you own or have the necessary rights to the User Content you submit and that such User Content does not violate any third-party rights.</p>
+                
+                <h2>7. Acceptable Use</h2>
+                <p>You agree not to use our Services:</p>
+                <ul>
+                    <li>For any illegal purpose or in violation of any local, state, national, or international law</li>
+                    <li>To violate, or encourage others to violate, any right of a third party</li>
+                    <li>To interfere with security-related features of our Services</li>
+                    <li>To interfere with the operation of our Services or any user's enjoyment of our Services</li>
+                    <li>To attempt to probe, scan, or test the vulnerability of any system or network</li>
+                    <li>To breach or otherwise circumvent any security or authentication measures</li>
+                    <li>To transmit any viruses, malware, or other types of malicious software</li>
+                    <li>To engage in any fraudulent, abusive, or otherwise illegal activities</li>
+                    <li>To collect or store personal data about other users without their express permission</li>
+                </ul>
+                
+                <h2>8. Third-Party Links and Content</h2>
+                <p>Our Services may contain links to third-party websites or services that are not owned or controlled by Peregrine Services LLC. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party websites or services.</p>
+                <p>You acknowledge and agree that Peregrine Services LLC shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with the use of or reliance on any such content, goods, or services available on or through any such websites or services.</p>
+                <p>We strongly advise you to read the terms and conditions and privacy policies of any third-party websites or services that you visit.</p>
+                
+                <h2>9. Disclaimer of Warranties</h2>
+                <div class="legal-notice">
+                    <p><strong>YOUR USE OF OUR SERVICES IS AT YOUR SOLE RISK. OUR SERVICES ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS. PEREGRINE SERVICES LLC EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</strong></p>
+                </div>
+                <p>Peregrine Services LLC makes no warranty that:</p>
+                <ul>
+                    <li>Our Services will meet your requirements</li>
+                    <li>Our Services will be uninterrupted, timely, secure, or error-free</li>
+                    <li>The results that may be obtained from the use of our Services will be accurate or reliable</li>
+                    <li>The quality of any products, services, information, or other material obtained by you through our Services will meet your expectations</li>
+                    <li>Any errors in our Services will be corrected</li>
+                </ul>
+                
+                <h2>10. Limitation of Liability</h2>
+                <div class="legal-notice">
+                    <p><strong>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL PEREGRINE SERVICES LLC, ITS AFFILIATES, DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION, LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM:</strong></p>
+                    <ul>
+                        <li><strong>YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE OUR SERVICES</strong></li>
+                        <li><strong>ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON OUR SERVICES</strong></li>
+                        <li><strong>ANY CONTENT OBTAINED FROM OUR SERVICES</strong></li>
+                        <li><strong>UNAUTHORIZED ACCESS, USE, OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT</strong></li>
+                    </ul>
+                </div>
+                <p>THIS LIMITATION OF LIABILITY SECTION APPLIES WHETHER THE ALLEGED LIABILITY IS BASED ON CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR ANY OTHER BASIS, EVEN IF PEREGRINE SERVICES LLC HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</p>
+                <p>IN NO EVENT SHALL THE AGGREGATE LIABILITY OF PEREGRINE SERVICES LLC EXCEED THE GREATER OF ONE HUNDRED U.S. DOLLARS (U.S. $100.00) OR THE AMOUNT YOU PAID PEREGRINE SERVICES LLC, IF ANY, IN THE PAST SIX MONTHS FOR THE SERVICES GIVING RISE TO THE CLAIM.</p>
+                
+                <h2>11. Indemnification</h2>
+                <p>You agree to defend, indemnify, and hold harmless Peregrine Services LLC and its affiliates, officers, directors, employees, and agents from and against any and all claims, damages, obligations, losses, liabilities, costs, or debt, and expenses (including but not limited to attorney's fees) arising from:</p>
+                <ul>
+                    <li>Your use of and access to our Services</li>
+                    <li>Your violation of any term of these Terms</li>
+                    <li>Your violation of any third-party right, including any copyright, property, or privacy right</li>
+                    <li>Any claim that your User Content caused damage to a third party</li>
+                </ul>
+                <p>This defense and indemnification obligation will survive these Terms and your use of our Services.</p>
+                
+                <h2>12. Termination</h2>
+                <p>We may terminate or suspend your access to our Services immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms.</p>
+                <p>Upon termination, your right to use our Services will immediately cease. If you wish to terminate your account, you may simply discontinue using our Services.</p>
+                <p>All provisions of these Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity, and limitations of liability.</p>
+                
+                <h2>13. Governing Law and Dispute Resolution</h2>
+                <h3>13.1 Governing Law</h3>
+                <p>These Terms shall be governed by and construed in accordance with the laws of the State of Florida, without regard to its conflict of law provisions.</p>
+                
+                <h3>13.2 Dispute Resolution</h3>
+                <p>Any dispute arising from or relating to these Terms shall be resolved through binding arbitration in St. Johns County, Florida, in accordance with the rules of the American Arbitration Association. Judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.</p>
+                <p>YOU AND PEREGRINE SERVICES LLC AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.</p>
+                
+                <h3>13.3 Time Limitation</h3>
+                <p>You agree that any claim or cause of action arising out of or related to these Terms or our Services must be filed within one (1) year after such claim or cause of action arose, otherwise such claim or cause of action is permanently barred.</p>
+                
+                <h2>14. Severability</h2>
+                <p>If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect. The invalid or unenforceable provision will be deemed superseded by a valid, enforceable provision that most closely matches the intent of the original provision.</p>
+                
+                <h2>15. Waiver</h2>
+                <p>No waiver of any term of these Terms shall be deemed a further or continuing waiver of such term or any other term, and Peregrine Services LLC's failure to assert any right or provision under these Terms shall not constitute a waiver of such right or provision.</p>
+                
+                <h2>16. Entire Agreement</h2>
+                <p>These Terms constitute the entire agreement between you and Peregrine Services LLC regarding our Services and supersede any prior agreements between you and us regarding the Services.</p>
+                
+                <h2>17. Assignment</h2>
+                <p>You may not assign or transfer these Terms, by operation of law or otherwise, without Peregrine Services LLC's prior written consent. Any attempt by you to assign or transfer these Terms without such consent will be null and void. Peregrine Services LLC may freely assign or transfer these Terms without restriction.</p>
+                
+                <h2>18. Notices</h2>
+                <p>We may provide any notice to you under these Terms by: (i) sending a message to the email address you provide; or (ii) by posting to our website. Notices sent by email will be effective when we send the email, and notices we provide by posting will be effective upon posting.</p>
+                <p>To give us notice under these Terms, you must contact us as follows:</p>
+                
+                <div class="contact-section">
+                    <p><strong>Peregrine Services LLC</strong><br>
+                    Attn: Legal Department<br>
+                    118 Cypress Bay Dr.<br>
+                    Ponte Vedra, FL 32081<br>
+                    United States</p>
+                    
+                    <p>Email: <strong>legal@peregrineservicesllc.com</strong><br>
+                    Phone: <strong>(904) 555-0123</strong></p>
+                </div>
+                
+                <h2>19. Force Majeure</h2>
+                <p>We shall not be liable for any failure to perform our obligations hereunder where such failure results from any cause beyond our reasonable control, including, without limitation, mechanical, electronic, or communications failure or degradation, acts of God, war, terrorism, riots, embargoes, acts of civil or military authorities, fire, floods, accidents, strikes, or shortages of transportation facilities, fuel, energy, labor, or materials.</p>
+                
+                <h2>20. Contact Information</h2>
+                <p>If you have any questions about these Terms, please contact us using the information above.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Peregrine Services LLC</h3>
+                    <p>Premium professional business solutions in Ponte Vedra, Florida. Strategic services for business growth and optimization since 2024.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <p><i class="fas fa-map-marker-alt"></i> 118 Cypress Bay Dr.<br>Ponte Vedra, FL 32081<br>United States</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="index.html#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal & Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="privacy-policy.html"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="terms-of-use.html" class="active"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+                        <li><a href="service-agreement.html"><i class="fas fa-chevron-right"></i> Service Agreement</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024-2026 Peregrine Services LLC. All rights reserved. | 118 Cypress Bay Dr., Ponte Vedra, FL 32081, United States</p>
+                <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Main Website</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#main-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('main-nav').classList.remove('active');
+            });
+        });
+        
+        // Set current year in footer
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElements = document.querySelectorAll('#currentYear');
+            yearElements.forEach(el => {
+                el.textContent = '2026';
+            });
+        });
+    </script>
+</body>
+</html>
